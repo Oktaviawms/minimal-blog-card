@@ -1,0 +1,85 @@
+/* Font Sora disimpan lokal agar tampil sama walau tanpa internet */
+@font-face {
+  font-family: Sora;
+  src: url("resources/fonts/sora.woff2") format("woff2");
+  font-weight: 100 800;
+  font-display: swap;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Sora, system-ui, sans-serif;
+  background: #fafaf9;
+}
+
+/* Menaruh kartu di tengah layar */
+main {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+}
+
+/* Kartu: lebar 368px, mengecil sendiri jika layar lebih sempit */
+.card {
+  width: 100%;
+  max-width: 368px;
+  padding-top: 16px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 8px 8px 20px 0 rgba(85, 85, 85, 0.08);
+}
+
+.card-image {
+  display: block;
+  width: calc(100% - 32px);
+  height: 152px;
+  margin: 0 16px;
+  object-fit: cover;
+  object-position: bottom;
+  border-radius: 8px;
+}
+
+.card-content {
+  padding: 16px 16px 20px;
+}
+
+.tag {
+  display: inline-block;
+  padding: 4px 16px;
+  border-radius: 20px;
+  background: #f2eafd;
+  color: #7c19ee;
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 13px;
+}
+
+h1 {
+  margin: 16px 0 4px;
+  color: #20293a;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 22px;
+}
+
+.description {
+  color: #394150;
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 21px;
+}
+
+.card-author {
+  border-top: 1px solid #e5eaf0;
+  padding: 20px 16px;
+  color: #394150;
+  font-size: 12px;
+  line-height: 15px;
+}
